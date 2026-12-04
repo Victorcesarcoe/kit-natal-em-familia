@@ -50,7 +50,7 @@ window.PRODUTO = {
 
   /* ---- 5. RASTREAMENTO ---- */
   rastreamento: {
-    pixelId: '',                       // ID do pixel da Meta, só números
+    pixelId: '1120527730794507',      // ID do pixel da Meta, só números
     viewContentSecao: 'conteudo',      // ViewContent dispara quando esta seção aparece na tela
     eventoCliqueComprar: 'ClicouComprar', // evento próprio de clique; '' desliga
     repassarParametros: true           // repassa utm_* e fbclid da página para o link do checkout
