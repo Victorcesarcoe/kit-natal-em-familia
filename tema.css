@@ -1,0 +1,29 @@
+/* =====================================================================
+   TEMA = identidade visual (cores e fontes).
+   Para outro produto, mude só as cores e, se quiser, as fontes.
+   Os tons "-d" são as versões mais escuras (fundos e títulos).
+   ===================================================================== */
+@font-face{font-family:'Fredoka';font-weight:600;font-display:swap;src:url(fontes/fredoka-600.woff2) format('woff2')}
+@font-face{font-family:'Fredoka';font-weight:700;font-display:swap;src:url(fontes/fredoka-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:400;font-display:swap;src:url(fontes/nunito-400.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:700;font-display:swap;src:url(fontes/nunito-700.woff2) format('woff2')}
+@font-face{font-family:'Nunito';font-weight:800;font-display:swap;src:url(fontes/nunito-800.woff2) format('woff2')}
+
+:root{
+  --cor-principal:#B8382C;      /* destaque: faixa do topo, números, passos */
+  --cor-principal-d:#8F2A20;    /* títulos, fundo da oferta e do rodapé */
+  --cor-apoio:#2F7D5B;          /* ícones de confirmação */
+  --cor-botao:#F2B43C;          /* botão de compra */
+  --cor-botao-d:#C98A12;        /* sombra do botão */
+  --cor-botao-texto:#2A1B00;
+  --cor-fundo-suave:#FFF4DC;    /* caixas e galeria */
+  --cor-fundo-rosado:#F6E3DF;   /* faixa final */
+  --cor-texto:#22313F;
+  --cor-texto-suave:#5B6B7A;
+  --cor-linha:#E3E8ED;
+  --cor-destaque-claro:#F6D9D4; /* textos claros sobre fundo escuro */
+  --cor-sim:#EAF5EE;            /* caixa "é para você" */
+  --cor-nao:#F3F5F7;            /* caixa "talvez não seja" */
+  --fonte-titulo:'Fredoka','Trebuchet MS',system-ui,sans-serif;
+  --fonte-texto:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+}

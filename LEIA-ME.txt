@@ -1,0 +1,19 @@
+KIT NATAL EM FAMILIA  -  pagina de vendas
+=========================================
+Abra o index.html no navegador para ver a pagina. Nao precisa instalar nada.
+
+ARQUIVOS
+  index.html   Casca da pagina. So o titulo e a descricao (Google) ficam aqui.
+  config.js    TUDO do produto: nome, textos, precos, imagens, checkout, pixel. E o unico que se edita.
+  tema.css     Cores e fontes (identidade visual).
+  estilo.css   Layout. Normalmente nao se edita.
+  app.js       Monta a pagina e cuida do rastreamento. Normalmente nao se edita.
+  imagens/     Paginas reais do PDF (JPG): destaque-*.jpg (760 px, vitrine), min-*.jpg (miniaturas) e as demais (579 px).
+  fontes/      Fontes Fredoka e Nunito (arquivos locais; licencas incluidas).
+
+ANTES DE PUBLICAR (veja o guia completo no documento "Guia de edicao")
+  1. config.js > comercial.checkoutUrl  = link do checkout da Cakto
+  2. config.js > rastreamento.pixelId   = ID do pixel da Meta
+  3. config.js > marca: empresa, documento, emailSuporte e links
+  4. config.js > ajustes.preview        = false
+  A faixa amarela no topo lista o que ainda falta enquanto preview for true.
