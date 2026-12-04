@@ -40,7 +40,7 @@ window.PRODUTO = {
     /* ÚNICO campo do link de compra: todos os botões da página (topo, barra fixa, oferta, final) usam este valor. */
     checkoutUrl: 'https://pay.cakto.com.br/gb69duh_1413655',   // link do checkout da Cakto (Kit Natal em Família)
     reembolsoUrl: 'https://reembolso.cakto.com.br',  // onde o comprador pede o reembolso (usado no texto da garantia)
-    notaPagamento: 'Pagamento por Pix ou cartão, na plataforma de checkout.',
+    notaPagamento: 'Total no checkout: {preco}, já com a taxa de serviço de R$ 0,99 da plataforma de pagamento. Pix ou cartão, à vista.',
     bump: {                  // o bump é configurado dentro da Cakto; aqui é só o aviso. Use null para esconder.
       nome: 'Cartões de Carinho — Natal em Família',
       preco: 9.90,
@@ -202,7 +202,8 @@ window.PRODUTO = {
       { p: 'O que é o adicional que aparece no checkout?', r: 'São os Cartões de Carinho, 10 cartões natalinos em outro PDF. É opcional: você só leva se marcar a caixinha antes de pagar.' },
       { p: 'Por quanto tempo posso usar?', r: 'O arquivo é seu: baixe, guarde e imprima quantas vezes quiser para a sua família. Não é permitido copiar e revender o material.' },
       { p: 'E se eu não gostar?', r: 'Você tem {dias} dias de garantia, contados da compra. Peça o reembolso em {reembolso}, com o e-mail ou o telefone usado no pedido.' },
-      { p: 'Como o pagamento é feito?', r: 'Pela plataforma de checkout, que processa o pagamento. Nós não guardamos dados de cartão.' }
+      { p: 'Como o pagamento é feito?', r: 'Pela plataforma de checkout, que processa o pagamento por Pix ou cartão, à vista. Nós não guardamos dados de cartão.' },
+      { p: 'Por que aparece uma taxa de serviço no checkout?', r: 'É uma taxa fixa de R$ 0,99 cobrada pela plataforma de pagamento em cada pedido. Ela já está incluída no valor de {preco}: o total que você paga no checkout é {preco}. Se pedir reembolso, a taxa também volta para você.' }
     ]
   },
 
