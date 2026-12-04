@@ -38,7 +38,7 @@ window.PRODUTO = {
     garantiaDias: 7,
     textoBotao: 'Quero o Kit por {preco}',
     /* ÚNICO campo do link de compra: todos os botões da página (topo, barra fixa, oferta, final) usam este valor. */
-    checkoutUrl: '',         // PENDENTE: link do checkout da Cakto (produto principal)
+    checkoutUrl: 'https://pay.cakto.com.br/gb69duh_1413655',   // link do checkout da Cakto (Kit Natal em Família)
     reembolsoUrl: 'https://reembolso.cakto.com.br',  // onde o comprador pede o reembolso (usado no texto da garantia)
     notaPagamento: 'Pagamento por Pix ou cartão, na plataforma de checkout.',
     bump: {                  // o bump é configurado dentro da Cakto; aqui é só o aviso. Use null para esconder.
