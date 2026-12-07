@@ -16,12 +16,13 @@ window.PRODUTO = {
     produto: 'Kit Natal em Família',
     etiquetaTopo: 'PDF para imprimir',
     /* DADOS REAIS DO VENDEDOR: preencha antes de divulgar. Vazio = não aparece no rodapé (nada é inventado). */
-    empresa: '',             // PENDENTE: nome da empresa ou do responsável
-    documento: '',           // PENDENTE: CNPJ ou CPF
-    emailSuporte: '',        // PENDENTE: e-mail de suporte
-    links: [                 // PENDENTE: URL das páginas; sem url o link não aparece no rodapé
-      { texto: 'Termos de uso', url: '' },
-      { texto: 'Política de privacidade', url: '' }
+    empresa: '',             // vazio de propósito: o rodapé mostra só o nome da marca (decisão do dono)
+    documento: '',           // vazio de propósito: sem CPF/CNPJ no rodapé (decisão do dono)
+    exigirIdentificacao: false, // false = não lista empresa e documento como pendência na faixa de prévia
+    emailSuporte: 'contato.kitnatal@gmail.com',
+    links: [                 // sem url o link não aparece no rodapé
+      { texto: 'Termos de uso', url: 'termos.html' },
+      { texto: 'Política de privacidade', url: 'privacidade.html' }
     ],
     aviso: 'Este site não é afiliado ao Facebook, ao Instagram nem à Meta. O arquivo é seu: imprima quantas vezes quiser. Não é permitido copiar e revender.'
   },

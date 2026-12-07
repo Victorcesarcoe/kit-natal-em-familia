@@ -104,8 +104,8 @@ function topo(){
 /* Rodapé: mostra só o que estiver preenchido em config.js. Campo vazio não aparece (nada é inventado) e entra nas pendências. */
 function rodape(){
   var id = [];
-  if(M.empresa) id.push(esc(M.empresa)); else pend.push('nome da empresa ou do responsável');
-  if(M.documento) id.push(esc(M.documento)); else pend.push('CNPJ ou CPF');
+  if(M.empresa) id.push(esc(M.empresa)); else if(M.exigirIdentificacao !== false) pend.push('nome da empresa ou do responsável');
+  if(M.documento) id.push(esc(M.documento)); else if(M.exigirIdentificacao !== false) pend.push('CNPJ ou CPF');
   var links = (M.links || []).map(function(l){
     if(l.url) return '<a href="' + esc(l.url) + '">' + esc(l.texto) + '</a>';
     pend.push(l.texto + ' (página)'); return '';
