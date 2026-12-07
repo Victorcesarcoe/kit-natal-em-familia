@@ -137,6 +137,9 @@ if(A.preview){
 } else if(pend.length){ console.warn('Pendências antes de divulgar:', pend.join(', ')); }
 if(M.produto && P.seo && P.seo.titulo) document.title = P.seo.titulo;
 
+/* ---- em modo prévia, pede aos buscadores para não indexar a página ---- */
+if(A.preview){ try{ var mr = document.createElement('meta'); mr.name = 'robots'; mr.content = 'noindex, nofollow'; document.head.appendChild(mr); }catch(e){} }
+
 /* ---- pixel e eventos (só fora do modo prévia) ---- */
 var pixelAtivo = !!(R.pixelId && !A.preview);
 function track(nome, dados, custom){ try{ if(pixelAtivo && window.fbq) window.fbq(custom ? 'trackCustom' : 'track', nome, dados || {}); }catch(e){} }
