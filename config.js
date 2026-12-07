@@ -8,7 +8,7 @@ window.PRODUTO = {
 
   /* ---- 1. AJUSTES ---- */
   ajustes: {
-    preview: true            // true = mostra a faixa de prévia e NÃO dispara o pixel. Mude para false ao publicar.
+    preview: false           // true = mostra a faixa de prévia e NÃO dispara o pixel. Mude para false ao publicar.
   },
 
   /* ---- 2. MARCA E RODAPÉ ---- */
