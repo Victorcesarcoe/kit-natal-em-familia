@@ -1,0 +1,7 @@
+wrangler.jsonc
+.assetsignore
+LEIA-ME.txt
+.git
+.gitignore
+.vercel
+node_modules
